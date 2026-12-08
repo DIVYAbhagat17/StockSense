@@ -1,0 +1,2 @@
+invoice_no,item,qty,rate,tax%,tax_amount,line_total,grand_total
+INV-2026-0412,Basmati Rice 5kg,50,380,5,950.00,19950.00,19950.00
